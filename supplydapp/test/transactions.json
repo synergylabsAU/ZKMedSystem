@@ -1,0 +1,36 @@
+[
+  {
+    "id": "TX1",
+    "action": "registerBatch",
+    "serial": "S12345",
+    "batchNumber": "B001",
+    "medicineName": "Panadol 500mg",
+    "expiryDate": 1777593600,
+    "metadata": "Paracetamol tablets, 100 pack",
+    "role": "Manufacturer"
+  },
+  {
+    "id": "TX2",
+    "action": "shipBatch",
+    "serial": "S12345",
+    "role": "Wholesaler"
+  },
+  {
+    "id": "TX3",
+    "action": "receiveBatch",
+    "serial": "S12345",
+    "role": "Pharmacy"
+  },
+  {
+    "id": "TX4",
+    "action": "dispenseBatch",
+    "serial": "S12345",
+    "role": "Pharmacy"
+  },
+  {
+    "id": "TX5",
+    "action": "recallBatch",
+    "serial": "S12345",
+    "role": "Regulator"
+  }
+]

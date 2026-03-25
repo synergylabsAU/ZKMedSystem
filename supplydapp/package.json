@@ -1,0 +1,22 @@
+{
+  "name": "supplydapp",
+  "version": "1.0.0",
+  "description": "Smart contracts and local blockchain tooling for the ACTMeds prototype",
+  "main": "index.js",
+  "scripts": {
+    "compile": "truffle compile",
+    "migrate": "truffle migrate",
+    "test": "truffle test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "ganache": "^7.9.2",
+    "truffle": "^5.11.5"
+  },
+  "dependencies": {
+    "react-icons": "^5.5.0"
+  }
+}

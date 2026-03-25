@@ -1,0 +1,4 @@
+serial,batchNumber,medicineName,expiryDate,metadata
+S12345,B001,Panadol 500mg,2026-05-01,"Paracetamol tablets, 100 pack"
+S67890,B002,Amoxicillin 250mg,2027-01-15,"Antibiotic capsules, 50 pack"
+S11223,B003,Insulin Pen,2025-11-20,"Insulin 3ml, 5 pack"

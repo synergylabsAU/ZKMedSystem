@@ -1,0 +1,98 @@
+form.card {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  max-width: 600px;
+  margin: 0 auto;
+  background: #1e293b; /* dark slate */
+  border: 1px solid #334155;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.25);
+}
+
+form.card h2 {
+  font-size: 1.3rem;
+  margin-bottom: 8px;
+  color: #f8fafc;
+}
+
+form.card label {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #cbd5e1;
+}
+
+form.card input,
+form.card select {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 6px;
+  border: 1px solid #475569;
+  background: #0f172a; /* slate-900 */
+  color: #f1f5f9;
+  font-size: 0.9rem;
+}
+
+form.card input:focus,
+form.card select:focus {
+  border-color: #3b82f6;
+  outline: none;
+  background: #1e293b;
+}
+
+/* Checkbox grid */
+form.card .grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 8px;
+}
+
+form.card .grid label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #e2e8f0;
+}
+
+/* Submit button */
+form.card button {
+  margin-top: 10px;
+  padding: 10px 16px;
+  background: #3b82f6;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: white;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+form.card button:hover {
+  background: #2563eb;
+}
+
+form.card button:disabled {
+  background: #475569;
+  cursor: not-allowed;
+}
+
+/* Toast messages */
+.toast {
+  margin-top: 10px;
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.toast-ok {
+  background: #16a34a;
+  color: white;
+}
+
+.toast-err {
+  background: #dc2626;
+  color: white;
+}

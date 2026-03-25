@@ -1,0 +1,116 @@
+/* Root palette (works on dark or light backgrounds) */
+:root {
+  --bg-card: #0f1624;              /* dark slate */
+  --bg-elev: #111a2b;
+  --border: #2a3a57;
+  --text: #e7eefc;
+  --muted: #9db0d3;
+  --accent: #6aa5ff;
+  --accent-strong: #4e8dff;
+  --success: #2ecc71;
+  --danger: #ff5c6c;
+  --chip: #1a2438;
+  --chip-active: #1f3966;
+  --shadow: 0 10px 24px rgba(0,0,0,0.35);
+}
+
+/* Card container */
+.signup-card {
+  background: linear-gradient(180deg, var(--bg-card), var(--bg-elev));
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  box-shadow: var(--shadow);
+  padding: clamp(18px, 3.5vw, 28px);
+  color: var(--text);
+  max-width: 980px;
+  margin: 28px auto;
+  position: relative;
+}
+
+/* Header */
+.signup-header h2 {
+  margin: 0 0 4px;
+  font-size: clamp(20px, 2.4vw, 26px);
+  letter-spacing: 0.3px;
+}
+.signup-header .muted {
+  color: var(--muted);
+  margin: 0 0 18px;
+}
+
+/* Grid layout */
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 14px clamp(12px, 2vw, 18px);
+  margin-bottom: 8px;
+}
+.field {
+  grid-column: span 12;
+}
+@media (min-width: 840px) {
+  .field { grid-column: span 6; }
+}
+
+/* Labels & inputs */
+label {
+  display: block;
+  font-size: 0.95rem;
+  margin-bottom: 6px;
+  color: var(--text);
+}
+.req {
+  color: var(--danger);
+  margin-left: 4px;
+}
+input, select, textarea {
+  width: 100%;
+  box-sizing: border-box;
+  background: #0a1220;
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 12px 14px;
+  outline: none;
+  transition: border-color .15s ease, box-shadow .15s ease, transform .02s ease;
+}
+input::placeholder, textarea::placeholder {
+  color: #6c7fa7;
+}
+input:focus, select:focus, textarea:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(106,165,255,.15);
+}
+.hint {
+  display: block;
+  color: var(--muted);
+  font-size: 0.82rem;
+  margin-top: 6px;
+}
+
+/* Roles section */
+.roles {
+  margin-top: 10px;
+}
+.role-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 8px;
+}
+.role-chip {
+  appearance: none;
+  border: 1px solid var(--border);
+  background: var(--chip);
+  color: var(--text);
+  padding: 10px 14px;
+  border-radius: 999px;
+  font-size: 0.95rem;
+  line-height: 1;
+  cursor: pointer;
+  transition: transform .04s ease, background .15s ease, border-color .15s ease;
+}
+.role-chip:hover { border-color: var(--accent); }
+.role-chip:active { transform: translateY(1px); }
+.role-chip.active {
+  background: linear-gradient(180deg, var(--chip-active), #1a3158);
